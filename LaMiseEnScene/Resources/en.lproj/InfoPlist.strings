@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "La Mise en scène";
+"NSHomeKitUsageDescription" = "La Mise en scène reads your smart bulbs to build lighting cues and run your shows. Everything stays on your device.";
+"NSMicrophoneUsageDescription" = "La Mise en scène listens to the sound level (never the content) to pulse your lights in time with the music.";

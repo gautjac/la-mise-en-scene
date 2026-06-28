@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		185E0354BCADD3D741C7737D /* CueTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC68752C09E39EA7F0FB33C /* CueTemplates.swift */; };
+		20F8844E4C305E5ED13A37F4 /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E26E7A3A249D99FF904ECD /* BoardView.swift */; };
+		3333B5272299CA0154AE2C02 /* StageVisualization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 501290FC3F7925B5C66A15B1 /* StageVisualization.swift */; };
+		476EF0A4165676FA43E6BAD2 /* LightState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BDD15A918CFDC0C79E7CE4A /* LightState.swift */; };
+		5228004F44058FEA4F15F2B7 /* StageLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E8AAAAF1294937BEC60D32 /* StageLight.swift */; };
+		8B517B246E074FBB16C3BA11 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 6D68756A58AF76251BE4A702 /* InfoPlist.strings */; };
+		8D738253C52B57237725EA4A /* SpectacleEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C17C67759D5FFA9A1859FE33 /* SpectacleEditorView.swift */; };
+		8FD340625DFAFA50FF511120 /* Cue.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6854FDBDFD3A56A715F4E9 /* Cue.swift */; };
+		995F639DF0013295A0B764F5 /* CueEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC806E6D3C1E708974AF088 /* CueEditorView.swift */; };
+		9AF743A3D43C35EB4AECE186 /* LaMiseEnSceneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBF87CDF1164B4E28EE3E58B /* LaMiseEnSceneApp.swift */; };
+		C0E378F6DE3A042FB5AD5FEC /* HomeKitBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 195915F5B720BB1379037CD1 /* HomeKitBridge.swift */; };
+		CC66E3ECF4BE80A2250DA520 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB3145D904F211C8FB921112 /* Stage.swift */; };
+		D684FC64A50BA9DC7F8A483D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A156AFA57FD0E926D12FF259 /* RootView.swift */; };
+		D8EAF4A5BBBB54B9A22E8847 /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09DBEA614CFE406FDAE2E3 /* StudioView.swift */; };
+		DBECA61A81CF99B9E3A73D22 /* BeatEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1C11F85E0ABC231F688733 /* BeatEngine.swift */; };
+		F1FE7310CCB5F6CE34C595F9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2D3901E294F32BD895AEB591 /* Assets.xcassets */; };
+		F511F24E9B44F1E6BFBF27E6 /* SpectacleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E400176BF69F8AD1E13BBC2 /* SpectacleView.swift */; };
+		FF63336C75CD40B9289ED414 /* LightBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24038F6B5584ABF9B42AC82A /* LightBoard.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		16E8AAAAF1294937BEC60D32 /* StageLight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageLight.swift; sourceTree = "<group>"; };
+		195915F5B720BB1379037CD1 /* HomeKitBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeKitBridge.swift; sourceTree = "<group>"; };
+		1E400176BF69F8AD1E13BBC2 /* SpectacleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectacleView.swift; sourceTree = "<group>"; };
+		24038F6B5584ABF9B42AC82A /* LightBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightBoard.swift; sourceTree = "<group>"; };
+		2D3901E294F32BD895AEB591 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3C1C11F85E0ABC231F688733 /* BeatEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeatEngine.swift; sourceTree = "<group>"; };
+		501290FC3F7925B5C66A15B1 /* StageVisualization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageVisualization.swift; sourceTree = "<group>"; };
+		6BDD15A918CFDC0C79E7CE4A /* LightState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightState.swift; sourceTree = "<group>"; };
+		6EC68752C09E39EA7F0FB33C /* CueTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CueTemplates.swift; sourceTree = "<group>"; };
+		7CC806E6D3C1E708974AF088 /* CueEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CueEditorView.swift; sourceTree = "<group>"; };
+		8F09DBEA614CFE406FDAE2E3 /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
+		A156AFA57FD0E926D12FF259 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		BBF87CDF1164B4E28EE3E58B /* LaMiseEnSceneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaMiseEnSceneApp.swift; sourceTree = "<group>"; };
+		BF75A0F0579996D1948B2FC9 /* LaMiseEnScene.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LaMiseEnScene.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C17C67759D5FFA9A1859FE33 /* SpectacleEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpectacleEditorView.swift; sourceTree = "<group>"; };
+		C9869E74FC0E232F89EF1CB6 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		CB3145D904F211C8FB921112 /* Stage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
+		CB6854FDBDFD3A56A715F4E9 /* Cue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cue.swift; sourceTree = "<group>"; };
+		D006112420DEB53FE04233EA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DF94E1C5B7093864BF65AC9A /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		F6E26E7A3A249D99FF904ECD /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1194BB4010F0E5A468D2C822 /* HomeKit */ = {
+			isa = PBXGroup;
+			children = (
+				195915F5B720BB1379037CD1 /* HomeKitBridge.swift */,
+			);
+			path = HomeKit;
+			sourceTree = "<group>";
+		};
+		1AA9E74B950D8D1083627246 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				CB3145D904F211C8FB921112 /* Stage.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		402612BFB662476FD125C04C /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				CB6854FDBDFD3A56A715F4E9 /* Cue.swift */,
+				6BDD15A918CFDC0C79E7CE4A /* LightState.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		648B53A70E8D979578AEE442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BBF87CDF1164B4E28EE3E58B /* LaMiseEnSceneApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		79F38193EA8ABDC3A9EE2B9E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F6E26E7A3A249D99FF904ECD /* BoardView.swift */,
+				7CC806E6D3C1E708974AF088 /* CueEditorView.swift */,
+				A156AFA57FD0E926D12FF259 /* RootView.swift */,
+				C17C67759D5FFA9A1859FE33 /* SpectacleEditorView.swift */,
+				1E400176BF69F8AD1E13BBC2 /* SpectacleView.swift */,
+				501290FC3F7925B5C66A15B1 /* StageVisualization.swift */,
+				8F09DBEA614CFE406FDAE2E3 /* StudioView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C34FAC2EA254A973F64B5FAB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6D68756A58AF76251BE4A702 /* InfoPlist.strings */,
+				2D3901E294F32BD895AEB591 /* Assets.xcassets */,
+				D006112420DEB53FE04233EA /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D4B7AEDA7908C822AD1833D9 = {
+			isa = PBXGroup;
+			children = (
+				E7BB9DC7E5D93A161702CF81 /* LaMiseEnScene */,
+				F0841742D3323C5FC1B7B3E6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E7BB9DC7E5D93A161702CF81 /* LaMiseEnScene */ = {
+			isa = PBXGroup;
+			children = (
+				648B53A70E8D979578AEE442 /* App */,
+				E95AEFB33C6589CE2F8408FF /* Engine */,
+				1194BB4010F0E5A468D2C822 /* HomeKit */,
+				402612BFB662476FD125C04C /* Model */,
+				C34FAC2EA254A973F64B5FAB /* Resources */,
+				1AA9E74B950D8D1083627246 /* Theme */,
+				79F38193EA8ABDC3A9EE2B9E /* Views */,
+			);
+			path = LaMiseEnScene;
+			sourceTree = "<group>";
+		};
+		E95AEFB33C6589CE2F8408FF /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				3C1C11F85E0ABC231F688733 /* BeatEngine.swift */,
+				6EC68752C09E39EA7F0FB33C /* CueTemplates.swift */,
+				24038F6B5584ABF9B42AC82A /* LightBoard.swift */,
+				16E8AAAAF1294937BEC60D32 /* StageLight.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		F0841742D3323C5FC1B7B3E6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BF75A0F0579996D1948B2FC9 /* LaMiseEnScene.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7FA21A6EFD2D8A4CD0CF852E /* LaMiseEnScene */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C16BB4C2E794FE33E1339F33 /* Build configuration list for PBXNativeTarget "LaMiseEnScene" */;
+			buildPhases = (
+				EE4A420897D9F7B44234F8B2 /* Sources */,
+				E1772781F4C0044582867E54 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LaMiseEnScene;
+			packageProductDependencies = (
+			);
+			productName = LaMiseEnScene;
+			productReference = BF75A0F0579996D1948B2FC9 /* LaMiseEnScene.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0BDABB24520AD065B88FC3B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					7FA21A6EFD2D8A4CD0CF852E = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CBBA3D598D3B9100CB3DF20E /* Build configuration list for PBXProject "LaMiseEnScene" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				fr,
+			);
+			mainGroup = D4B7AEDA7908C822AD1833D9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F0841742D3323C5FC1B7B3E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7FA21A6EFD2D8A4CD0CF852E /* LaMiseEnScene */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E1772781F4C0044582867E54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1FE7310CCB5F6CE34C595F9 /* Assets.xcassets in Resources */,
+				8B517B246E074FBB16C3BA11 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE4A420897D9F7B44234F8B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBECA61A81CF99B9E3A73D22 /* BeatEngine.swift in Sources */,
+				20F8844E4C305E5ED13A37F4 /* BoardView.swift in Sources */,
+				8FD340625DFAFA50FF511120 /* Cue.swift in Sources */,
+				995F639DF0013295A0B764F5 /* CueEditorView.swift in Sources */,
+				185E0354BCADD3D741C7737D /* CueTemplates.swift in Sources */,
+				C0E378F6DE3A042FB5AD5FEC /* HomeKitBridge.swift in Sources */,
+				9AF743A3D43C35EB4AECE186 /* LaMiseEnSceneApp.swift in Sources */,
+				FF63336C75CD40B9289ED414 /* LightBoard.swift in Sources */,
+				476EF0A4165676FA43E6BAD2 /* LightState.swift in Sources */,
+				D684FC64A50BA9DC7F8A483D /* RootView.swift in Sources */,
+				8D738253C52B57237725EA4A /* SpectacleEditorView.swift in Sources */,
+				F511F24E9B44F1E6BFBF27E6 /* SpectacleView.swift in Sources */,
+				CC66E3ECF4BE80A2250DA520 /* Stage.swift in Sources */,
+				5228004F44058FEA4F15F2B7 /* StageLight.swift in Sources */,
+				3333B5272299CA0154AE2C02 /* StageVisualization.swift in Sources */,
+				D8EAF4A5BBBB54B9A22E8847 /* StudioView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		6D68756A58AF76251BE4A702 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C9869E74FC0E232F89EF1CB6 /* en */,
+				DF94E1C5B7093864BF65AC9A /* fr */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		2895CBC9DB4D65864CD6BBEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		485F36D9267FBD3F016AEB4D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LaMiseEnScene/Resources/LaMiseEnScene.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LaMiseEnScene/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LaMiseEnScene;
+				PRODUCT_NAME = LaMiseEnScene;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BD3810DE40BDBFAC869ECB64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LaMiseEnScene/Resources/LaMiseEnScene.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LaMiseEnScene/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LaMiseEnScene;
+				PRODUCT_NAME = LaMiseEnScene;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CD1CABC067A7CF38752D3179 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C16BB4C2E794FE33E1339F33 /* Build configuration list for PBXNativeTarget "LaMiseEnScene" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				485F36D9267FBD3F016AEB4D /* Debug */,
+				BD3810DE40BDBFAC869ECB64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CBBA3D598D3B9100CB3DF20E /* Build configuration list for PBXProject "LaMiseEnScene" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2895CBC9DB4D65864CD6BBEF /* Debug */,
+				CD1CABC067A7CF38752D3179 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0BDABB24520AD065B88FC3B6 /* Project object */;
+}

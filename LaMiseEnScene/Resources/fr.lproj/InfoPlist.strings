@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "La Mise en scène";
+"NSHomeKitUsageDescription" = "La Mise en scène lit vos ampoules connectées pour bâtir des « cues » d'éclairage et lancer vos spectacles. Tout reste sur votre appareil.";
+"NSMicrophoneUsageDescription" = "La Mise en scène écoute le niveau sonore (jamais le contenu) pour faire pulser vos éclairages au rythme de la musique.";

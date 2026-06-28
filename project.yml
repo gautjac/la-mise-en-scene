@@ -1,0 +1,89 @@
+name: LaMiseEnScene
+options:
+  bundleIdPrefix: com.jac
+  developmentLanguage: fr
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    # Swift 5 language mode — matches the rest of Jac's native stack and keeps
+    # HomeKit's delegate/callback world free of strict-concurrency actor churn.
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: 9WZ66DZ69J
+    CODE_SIGN_STYLE: Automatic
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  LaMiseEnScene:
+    type: application
+    platform: iOS
+    sources:
+      - path: LaMiseEnScene
+        excludes:
+          - "Resources/LaMiseEnScene.entitlements"
+    resources:
+      - path: LaMiseEnScene/Resources/Assets.xcassets
+      - path: LaMiseEnScene/Resources/fr.lproj
+      - path: LaMiseEnScene/Resources/en.lproj
+    entitlements:
+      path: LaMiseEnScene/Resources/LaMiseEnScene.entitlements
+      properties:
+        # The whole point of the app: read & drive HomeKit lightbulbs (Matter
+        # bulbs surface through HomeKit too). Behind this entitlement the build
+        # still succeeds without a provisioned HomeKit App ID because every
+        # HomeKit call is guarded by permission/availability checks and the app
+        # falls back to the simulated light board.
+        com.apple.developer.homekit: true
+    info:
+      path: LaMiseEnScene/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: La Mise en scène
+        CFBundleName: LaMiseEnScene
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        ITSAppUsesNonExemptEncryption: false
+        NSHumanReadableCopyright: "© 2026 Jacques Gautreau"
+        CFBundleDevelopmentRegion: fr
+        CFBundleLocalizations: [fr, en]
+        UILaunchScreen:
+          UIColorName: ""
+        UIUserInterfaceStyle: Dark
+        # HomeKit: required usage string or the app crashes the instant it
+        # touches HMHomeManager.
+        NSHomeKitUsageDescription: "La Mise en scène lit vos ampoules connectées pour bâtir des « cues » d'éclairage et lancer vos spectacles. Tout reste sur votre appareil."
+        # Microphone: the beat-sync option taps the mic level to pulse cues to
+        # music. Optional — the app works fully without granting it.
+        NSMicrophoneUsageDescription: "La Mise en scène écoute le niveau sonore (jamais le contenu) pour faire pulser vos éclairages au rythme de la musique."
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        "UISupportedInterfaceOrientations~ipad":
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LaMiseEnScene
+        PRODUCT_NAME: LaMiseEnScene
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+schemes:
+  LaMiseEnScene:
+    build:
+      targets:
+        LaMiseEnScene: all
+    run:
+      config: Debug
+    archive:
+      config: Release
